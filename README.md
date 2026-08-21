@@ -1,36 +1,67 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Northline Outdoor Co.
 
-## Getting Started
+**Business Website Concept — C1XS Studios**
 
-First, run the development server:
+Northline Outdoor Co. is a fictional residential landscaping and outdoor services brand created as a portfolio concept for **C1XS Studios**.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+The project demonstrates a polished multi-page business website focused on presenting services, showcasing completed work, building customer trust, and generating service inquiries.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Live Demo
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+https://c1xs-northline-outdoor.vercel.app/
 
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
+## Project Overview
 
-## Learn More
+Northline was designed as an example of the type of website included in the **C1XS Studios Business Website Package**.
 
-To learn more about Next.js, take a look at the following resources:
+The goal was to create a professional, modern landscaping website that feels established and trustworthy while remaining clean, responsive, and easy for potential customers to navigate.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Pages
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
+- Home
+- Services
+- Projects
+- About
+- Contact
 
-## Deploy on Vercel
+## Features
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- Fully responsive desktop, tablet, and mobile design
+- Multi-page website architecture
+- Mobile navigation
+- Service presentation
+- Landscaping project showcase
+- Customer testimonial section
+- About / company philosophy sections
+- Lead-generation calls to action
+- Free estimate contact form interface
+- Per-page SEO metadata
+- Optimized project imagery
+- Reusable site header and footer components
+- Production deployment through Vercel
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+## Technology
+
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Lucide React
+- Vercel
+- Git / GitHub
+
+## Portfolio Disclaimer
+
+**Northline Outdoor Co. is a fictional business created for demonstration purposes.**
+
+The company name, testimonials, contact information, service area, project descriptions, and related business information shown on the website are part of the concept.
+
+The website exists to demonstrate the design and development capabilities of **C1XS Studios** and should not be interpreted as representing a real landscaping company or paid client.
+
+## C1XS Studios
+
+**O.O.A.K. — One of a Kind**
+
+Web design, development, software, digital services, and interactive experiences.
+
+© 2026 C1XS Studios.
